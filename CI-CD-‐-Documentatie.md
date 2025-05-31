@@ -151,6 +151,6 @@ En maakt het een nieuwe image in **uw repository** -> **Packages**.
 ### Pipeline:
 ![Screenshot 2025-05-31 024530](https://github.com/user-attachments/assets/1c29041a-7e20-4612-b4e2-67c70494b5f4)
 
-### Package
+### Package:
 ![Screenshot 2025-05-31 025322](https://github.com/user-attachments/assets/127e7c03-a186-4cd6-8257-35dec150e7f9)
 
